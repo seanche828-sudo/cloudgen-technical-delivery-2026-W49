@@ -1,0 +1,10 @@
+{
+  "client": "CloudGen",
+  "delivery_week": 18,
+  "publication_date": "2026-11-30",
+  "expiry_date": "2026-12-30",
+  "expiry_days": 30,
+  "archive": "cloudgen-week-18-technical-deliverables-20261130.zip",
+  "encryption": "WinZip AES-256",
+  "password_delivery": "offline"
+}
